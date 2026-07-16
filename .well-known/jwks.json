@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "n": "rD2wb6UKUMgI795aoeQlgjpMXR6-hAUamRuFLbo-wQiQTa66b7xSbeAYDuAjD1tTiuChM62NnGOESj3DfJ2t9i8lStYgoV7vJVVyPAfpX5qVvGqDXuLybsYSKPrfafGLXAKbSGRZ9ygtNxyN8KsTqPXihmUM5lmcGT19g5ZhVuZQNmdcF5cD3adnkPakg-I1Dd87KKrL-LFmF7M-PjNiE1L6AoIfX4qDHHKCbM14Ra_f0W-OKjtDOspUaS2g4Rn2Ej6PoAYvC2xJQQE_dOhXPgP9C-croUZj2oziS63CKZwUwbXz63D9tibL-1E025bWbDrAfbIiiuJz4L6pdjD3DQ",
+      "e": "AQAB",
+      "alg": "RS256",
+      "use": "sig",
+      "kid": "airflow-key-v1"
+    }
+  ]
+}
